@@ -1,0 +1,11 @@
+show_id,show_name,season,production_start,production_end,primary_market
+SH1000,Show_1,3,2023-02-13,2023-06-11,Sweden
+SH1001,Show_2,1,2023-01-30,2023-04-18,Italy
+SH1002,Show_3,3,2023-02-07,2023-05-06,Spain
+SH1003,Show_4,3,2023-01-02,2023-03-14,Sweden
+SH1004,Show_5,1,2023-03-01,2023-05-29,Sweden
+SH1005,Show_6,1,2023-01-21,2023-05-10,Germany
+SH1006,Show_7,3,2023-02-02,2023-03-18,Poland
+SH1007,Show_8,2,2023-01-12,2023-04-13,Italy
+SH1008,Show_9,3,2023-02-27,2023-05-29,France
+SH1009,Show_10,3,2023-01-22,2023-04-08,Sweden

@@ -1,0 +1,21 @@
+vendor_id,vendor_name,vendor_market,vendor_type
+V200,Vendor_1,Germany,Catering
+V201,Vendor_2,Netherlands,Catering
+V202,Vendor_3,Spain,Catering
+V203,Vendor_4,Ireland,Catering
+V204,Vendor_5,Germany,Transport
+V205,Vendor_6,Italy,Post-Production
+V206,Vendor_7,Germany,Location Services
+V207,Vendor_8,Netherlands,Equipment
+V208,Vendor_9,Italy,Catering
+V209,Vendor_10,Ireland,Crew Agency
+V210,Vendor_11,Netherlands,Catering
+V211,Vendor_12,France,Crew Agency
+V212,Vendor_13,Spain,Location Services
+V213,Vendor_14,Ireland,Location Services
+V214,Vendor_15,France,Location Services
+V215,Vendor_16,Portugal,Crew Agency
+V216,Vendor_17,Ireland,Catering
+V217,Vendor_18,Portugal,Location Services
+V218,Vendor_19,Italy,Transport
+V219,Vendor_20,France,Crew Agency
